@@ -1,0 +1,17 @@
+{% extends 'loginbase.html' %}
+
+{% block titulo %}
+    <title>Create Your Account</title>
+{% endblock %}
+
+{% block conteudo %}
+<div class="main_box">
+    <h1 class="main_title">Create Your Account</h1>
+    <form method="post">
+        <div>Nome<input type="text" name="nomeForm" class="nome"><br></div>
+        <div>Senha<input type="password" name="senhaForm" class="senha"></div>
+        <input type="submit" value="Sign Up" class="login_button">
+    </form>
+    <a href="/login" class="other_button">Already have an account? Login</a>
+</div>
+{% endblock %}

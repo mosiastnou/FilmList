@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+h1 {
+   text-align: center;
+   margin-top: 30px;
+   color: #FD8A1C;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: #0746ab;
+    height: 115px;
+}
+
+.logo {
+    width: 200px;
+    margin-left: 30px;
+    margin-bottom: 0;
+}
+
+.pesquisa_input {
+    outline: none;
+    width: 400px;
+    height: 40px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+.pesquisa_botao {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: white;
+    margin-left: 5px;
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+.canto {
+    display: flex;
+    margin-left: auto;
+    height: 20px;
+    align-items: center;  
+}
+
+.perfil,
+.perfil:visited,
+.perfil:hover,
+.perfil:active {
+    display: flex;
+    align-items: center;
+    margin-right: 40px;
+    margin-left: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.perfil p {
+    margin-left: 5px;
+}
+
+
+
+
+.voltarhomelink {
+    margin-left: auto;
+    padding-right: 10px;
+}
+
+.pagina_inicial {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 20px;
+}
+
+.poster {
+    width: 100%;
+    object-fit: contain;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.6);
+}
+
+
+
+.movie_box {
+    display: flex;
+}
+.main_box_movie_page {
+    margin: 20px;
+}
+.poster_movie_page {
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.6);
+}
+.snopse_movie_page {
+    margin: auto 0;
+}
+.add_playlist {
+    margin-top: 40px;
+}
+.button_playlist {
+    display: block;
+    margin: 0 auto;
+    background-color: #0746ab;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+

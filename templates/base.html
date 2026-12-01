@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block titulo %}{% endblock %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/"><img src="{{ url_for('static', filename='Logo.png' ) }}" alt="" class='logo'></a>
+        <div class="canto">
+            <form>
+                <input type="text" placeholder="Pesquisar..." name="pesquisaInput" class="pesquisa_input">
+                <button type="submit" class="pesquisa_botao">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+            <a href="/perfil" class="perfil"><i class="fa-regular fa-user"></i><p>Your Playlist</p></a> 
+        </div>
+    </header>
+    {% block conteudo %}
+
+    {% endblock %}
+</body>
+</html>

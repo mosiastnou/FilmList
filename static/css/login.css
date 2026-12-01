@@ -1,0 +1,46 @@
+.main_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+.main_box form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main_box form div {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    font-size: 14px;
+}
+
+.main_title {
+    margin-bottom: 30px;
+}
+
+.nome,
+.senha {
+    padding-left: 10px;
+    height: 25px;
+}
+
+.login_button {
+    background-color: #0746ab;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.other_button {
+    margin-top: 30px;
+}
+
+.erro {
+    color: red;
+}

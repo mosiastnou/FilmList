@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/perfil.css') }}">
+{% endblock %}
+
+{% block conteudo %}
+<div class="content">
+    <div class="upper">
+        <h1 class="titulo">Hi, {{ nome }}!</h1>
+        <a href="/logout" class="logout">Logout</a><br>
+    </div>
+
+    <h2>Your playlist:</h2>
+    <div class="playlist">
+    {% for filme in playlist %}
+        <div class="filme">
+            <img src="{{ filme['poster'] }}" alt="Poster do Filme" class="poster_in_perfil">
+            <a href="/filme/{{ filme['title'] }}">{{ filme['title'] }}</a><br>
+            <form name="deleteButton" method="post" class="delete_form">
+                <input type="hidden" name="title" value="{{ filme['title'] }}">
+                <button class="delete_button"><i class="fa-solid fa-trash"></i></button>
+            </form>
+        </div>
+    {% endfor %}
+    </div>
+</div>
+
+{% endblock %}
